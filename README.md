@@ -23,9 +23,9 @@ HTML5, CSS3 (Flexbox, Grid, media queries), vanilla JavaScript, JSON, GitHub Pag
 Edit `data/portfolio.json` only. Add an object to the `projects` array (with `title`, `description`, `image`, `technologies`, `link`) and refresh. No HTML or JavaScript changes needed.
 
 ## Links
-- Repository: _add your GitHub repository URL here_
-- Live site: _add your GitHub Pages URL here_
-
+- Repository: https://github.com/joyceannbaco
+- Live site: https://joyceannbaco.github.io/baco-joyce-portfolio
+  
 ## Screenshots
 Add desktop and mobile screenshots from the deployed site in a `screenshots/` folder and link them here.
 
